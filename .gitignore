@@ -1,0 +1,16 @@
+# Ignore SSH, GPG, and Credentials
+.ssh/
+.gnupg/
+*id_rsa*
+*id_ed25519*
+*.pem
+*.key
+
+# Ignore Shell Histories and Logs
+.bash_history
+.zsh_history
+*.log
+
+# Ignore Session Caches
+.cache/
+xfce4/panel/launcher-*/
